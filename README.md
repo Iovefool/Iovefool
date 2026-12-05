@@ -6,13 +6,13 @@
 
    ![](https://files.catbox.moe/f7yh3l.png)
 
-[rentry](https://rentry.co/foreternal)  [新book](https://listography.com/remorseful)  [listo](https://guns.lol/remorse4ul)  [𐙚guns](https://listography.com/remorseful)
+[rentry](https://rentry.co/foreternal)  [新book](https://vampiris.atabook.org/l)  [listo](https://listography.com/remorseful)  [𐙚guns]( https://guns.lol/remorse4ul)
 ‎
 <details>
 <summary align="center">  ♡</summary>
 <br>
 
- 
+
 
 
 <p align="center">
